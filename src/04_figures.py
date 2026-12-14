@@ -182,8 +182,9 @@ for i, (a, b) in enumerate(zip(vr, vg)):
 ax.axhline(0, color="0.4", lw=0.5)
 ax.set_xticks(xs), ax.set_xticklabels([n for _, n in tg])
 ax.set_ylabel("$R^2$ (pooled out-of-fold)")
-ax.set_ylim(-0.22, 1.02)
-ax.legend(loc="upper left", handlelength=1.1)
+ax.set_ylim(-0.22, 1.16)
+ax.legend(loc="upper left", handlelength=1.1, fontsize=5.8,
+          borderpad=0.2, borderaxespad=0.6)
 ax.set_title("same features, three targets (XGBoost)", pad=3)
 letter(ax, "b")
 fig.savefig(FIG / "fig2_validation.png")
