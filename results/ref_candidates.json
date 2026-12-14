@@ -1,0 +1,434 @@
+[
+ {
+  "query": "Reverse osmosis desalination: water sources, technology, and today's challenges",
+  "similarity": 1.0,
+  "title": "Reverse osmosis desalination: Water sources, technology, and today's challenges",
+  "authors": [
+   "Greenlee, Lauren F.",
+   "Lawler, Desmond F.",
+   "Freeman, Benny D.",
+   "Marrot, Benoit",
+   "Moulin, Philippe"
+  ],
+  "journal": "Water Research",
+  "volume": "43",
+  "page": "2317-2348",
+  "year": 2009,
+  "doi": "10.1016/j.watres.2009.03.010",
+  "type": "journal-article"
+ },
+ {
+  "query": "The future of seawater desalination: energy, technology, and the environment",
+  "similarity": 1.0,
+  "title": "The Future of Seawater Desalination: Energy, Technology, and the Environment",
+  "authors": [
+   "Elimelech, Menachem",
+   "Phillip, William A."
+  ],
+  "journal": "Science",
+  "volume": "333",
+  "page": "712-717",
+  "year": 2011,
+  "doi": "10.1126/science.1200488",
+  "type": "journal-article"
+ },
+ {
+  "query": "Materials for next-generation desalination and water purification membranes",
+  "similarity": 1.0,
+  "title": "Materials for next-generation desalination and water purification membranes",
+  "authors": [
+   "Werber, Jay R.",
+   "Osuji, Chinedum O.",
+   "Elimelech, Menachem"
+  ],
+  "journal": "Nature Reviews Materials",
+  "volume": "1",
+  "page": "",
+  "year": 2016,
+  "doi": "10.1038/natrevmats.2016.18",
+  "type": "journal-article"
+ },
+ {
+  "query": "Maximizing the right stuff: the trade-off between membrane permeability and selectivity",
+  "similarity": 1.0,
+  "title": "Maximizing the right stuff: The trade-off between membrane permeability and selectivity",
+  "authors": [
+   "Park, Ho Bum",
+   "Kamcev, Jovan",
+   "Robeson, Lloyd M.",
+   "Elimelech, Menachem",
+   "Freeman, Benny D."
+  ],
+  "journal": "Science",
+  "volume": "356",
+  "page": "",
+  "year": 2017,
+  "doi": "10.1126/science.aab0530",
+  "type": "journal-article"
+ },
+ {
+  "query": "Seven chemical separations to change the world",
+  "similarity": 1.0,
+  "title": "Seven chemical separations to change the world",
+  "authors": [
+   "Sholl, David S.",
+   "Lively, Ryan P."
+  ],
+  "journal": "Nature",
+  "volume": "532",
+  "page": "435-437",
+  "year": 2016,
+  "doi": "10.1038/532435a",
+  "type": "journal-article"
+ },
+ {
+  "query": "The open membrane database: synthesis-structure-performance relationships of reverse osmosis membranes",
+  "similarity": 0.98,
+  "title": "The open membrane database: Synthesis–structure–performance relationships of reverse osmosis membranes",
+  "authors": [
+   "Ritt, Cody L.",
+   "Stassin, Timothée",
+   "Davenport, Douglas M.",
+   "DuChanois, Ryan M.",
+   "Nulens, Ines",
+   "Yang, Zhe",
+   "Ben-Zvi, Adi",
+   "Segev-Mark, Naama"
+  ],
+  "journal": "Journal of Membrane Science",
+  "volume": "641",
+  "page": "119927",
+  "year": 2022,
+  "doi": "10.1016/j.memsci.2021.119927",
+  "type": "journal-article"
+ },
+ {
+  "query": "Kinetics of film formation by interfacial polycondensation",
+  "similarity": 1.0,
+  "title": "Kinetics of Film Formation by Interfacial Polycondensation",
+  "authors": [
+   "Freger, Viatcheslav"
+  ],
+  "journal": "Langmuir",
+  "volume": "21",
+  "page": "1884-1894",
+  "year": 2005,
+  "doi": "10.1021/la048085v",
+  "type": "journal-article"
+ },
+ {
+  "query": "Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",
+  "similarity": 0.99,
+  "title": "Cross‐validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",
+  "authors": [
+   "Roberts, David R.",
+   "Bahn, Volker",
+   "Ciuti, Simone",
+   "Boyce, Mark S.",
+   "Elith, Jane",
+   "Guillera‐Arroita, Gurutzeta",
+   "Hauenstein, Severin",
+   "Lahoz‐Monfort, José J."
+  ],
+  "journal": "Ecography",
+  "volume": "40",
+  "page": "913-929",
+  "year": 2017,
+  "doi": "10.1111/ecog.02881",
+  "type": "journal-article"
+ },
+ {
+  "query": "Leakage in data mining: formulation, detection, and avoidance",
+  "similarity": 0.53,
+  "title": "Leakage in data mining",
+  "authors": [
+   "Kaufman, Shachar",
+   "Rosset, Saharon",
+   "Perlich, Claudia"
+  ],
+  "journal": "Proceedings of the 17th ACM SIGKDD international conference on Knowledge discovery and data mining",
+  "volume": "",
+  "page": "556-563",
+  "year": 2011,
+  "doi": "10.1145/2020408.2020496",
+  "type": "proceedings-article"
+ },
+ {
+  "query": "Bias in error estimation when using cross-validation for model selection",
+  "similarity": 1.0,
+  "title": "Bias in error estimation when using cross-validation for model selection",
+  "authors": [
+   "Varma, Sudhir",
+   "Simon, Richard"
+  ],
+  "journal": "BMC Bioinformatics",
+  "volume": "7",
+  "page": "",
+  "year": 2006,
+  "doi": "10.1186/1471-2105-7-91",
+  "type": "journal-article"
+ },
+ {
+  "query": "XGBoost: a scalable tree boosting system",
+  "similarity": 0.298,
+  "title": "XGBoost",
+  "authors": [
+   "Chen, Tianqi",
+   "Guestrin, Carlos"
+  ],
+  "journal": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+  "volume": "",
+  "page": "785-794",
+  "year": 2016,
+  "doi": "10.1145/2939672.2939785",
+  "type": "proceedings-article"
+ },
+ {
+  "query": "Random forests Breiman machine learning",
+  "similarity": 0.571,
+  "title": "Random Forests: Finding Quasars",
+  "authors": [
+   "Breiman, Leo",
+   "Last, Michael",
+   "Rice, John"
+  ],
+  "journal": "Statistical Challenges in Astronomy",
+  "volume": "",
+  "page": "243-254",
+  "year": null,
+  "doi": "10.1007/0-387-21529-8_16",
+  "type": "book-chapter"
+ },
+ {
+  "query": "A unified approach to interpreting model predictions",
+  "similarity": 0.5,
+  "title": "Interpreting Uncertainty in Model Predictions for Covid-19 Diagnosis",
+  "authors": [
+   "Murugamoorthy, Gayathiri",
+   "Khan, Naimul"
+  ],
+  "journal": "",
+  "volume": "",
+  "page": "",
+  "year": 2023,
+  "doi": "10.32920/22734407",
+  "type": "posted-content"
+ },
+ {
+  "query": "From local explanations to global understanding with explainable AI for trees",
+  "similarity": 1.0,
+  "title": "From local explanations to global understanding with explainable AI for trees",
+  "authors": [
+   "Lundberg, Scott M.",
+   "Erion, Gabriel",
+   "Chen, Hugh",
+   "DeGrave, Alex",
+   "Prutkin, Jordan M.",
+   "Nair, Bala",
+   "Katz, Ronit",
+   "Himmelfarb, Jonathan"
+  ],
+  "journal": "Nature Machine Intelligence",
+  "volume": "2",
+  "page": "56-67",
+  "year": 2020,
+  "doi": "10.1038/s42256-019-0138-9",
+  "type": "journal-article"
+ },
+ {
+  "query": "Predicting water and salt permeance of polymeric desalination membranes using interpretable machine learning",
+  "similarity": 1.0,
+  "title": "Predicting water and salt permeance of polymeric desalination membranes using interpretable machine learning",
+  "authors": [
+   "Chahbi, A.",
+   "Rochd, S.",
+   "Ezaier, Y.",
+   "Dari, H.",
+   "Korchi, M.",
+   "Moultif, R.",
+   "Hader, A.",
+   "Tarras, I."
+  ],
+  "journal": "Euro-Mediterranean Journal for Environmental Integration",
+  "volume": "11",
+  "page": "",
+  "year": 2026,
+  "doi": "10.1007/s41207-026-01223-8",
+  "type": "journal-article"
+ },
+ {
+  "query": "Optimizing water-salt separation performance and mechanistic analysis of TFNi nanofiltration membranes via explainable machine learning",
+  "similarity": 1.0,
+  "title": "Optimizing water-salt separation performance and mechanistic analysis of TFNi nanofiltration membranes via explainable machine learning",
+  "authors": [
+   "Chang, Ruonan",
+   "Guan, Hao",
+   "Cai, Xianhe",
+   "Hao, Shengnan",
+   "Zhang, Haiyang",
+   "Ji, Zhanlin"
+  ],
+  "journal": "Desalination",
+  "volume": "625",
+  "page": "119925",
+  "year": 2026,
+  "doi": "10.1016/j.desal.2026.119925",
+  "type": "journal-article"
+ },
+ {
+  "query": "Revealing key structural and operating parameters on salt/dye separation of loose nanofiltration membrane by ensemble machine learning",
+  "similarity": 1.0,
+  "title": "Revealing key structural and operating parameters on salt/dye separation of loose nanofiltration membrane by ensemble machine learning",
+  "authors": [
+   "Zhang, Yuanji",
+   "Han, Bingxue",
+   "Song, Qiangqiang",
+   "Jin, Shanshan",
+   "Lu, Zhen",
+   "Lu, Shuai",
+   "Zhang, Xiang",
+   "Zhang, Yatao"
+  ],
+  "journal": "Journal of Membrane Science",
+  "volume": "732",
+  "page": "124274",
+  "year": 2025,
+  "doi": "10.1016/j.memsci.2025.124274",
+  "type": "journal-article"
+ },
+ {
+  "query": "Machine learning for membrane science and technology",
+  "similarity": 0.732,
+  "title": "Machine learning for the advancement of membrane science and technology: A critical review",
+  "authors": [
+   "Ignacz, Gergo",
+   "Bader, Lana",
+   "Beke, Aron K.",
+   "Ghunaim, Yasir",
+   "Shastry, Tejus",
+   "Vovusha, Hakkim",
+   "Carbone, Matthew R.",
+   "Ghanem, Bernard"
+  ],
+  "journal": "Journal of Membrane Science",
+  "volume": "713",
+  "page": "123256",
+  "year": 2025,
+  "doi": "10.1016/j.memsci.2024.123256",
+  "type": "journal-article"
+ },
+ {
+  "query": "Interpretable machine learning for water treatment",
+  "similarity": 0.286,
+  "title": "Review for \"Enhancing source water quality predictions to improve treatment by integrating watershed data on water quality, river flow and rainfall into interpretable machine learning algorithms\"",
+  "authors": [],
+  "journal": "",
+  "volume": "",
+  "page": "",
+  "year": 2026,
+  "doi": "10.1039/d6ew00235h/v1/review1",
+  "type": "peer-review"
+ },
+ {
+  "query": "Concentration polarization in reverse osmosis desalination",
+  "similarity": 0.853,
+  "title": "Control of concentration polarization in reverse osmosis desalination of water",
+  "authors": [
+   "Strathmann, H.",
+   "Keilin, B."
+  ],
+  "journal": "Desalination",
+  "volume": "6",
+  "page": "179-201",
+  "year": 1969,
+  "doi": "10.1016/0011-9164(69)80003-2",
+  "type": "journal-article"
+ },
+ {
+  "query": "Reverse osmosis membrane performance prediction machine learning SHAP",
+  "similarity": 0.718,
+  "title": "Reverse Osmosis Membrane Performance Degradation",
+  "authors": [
+   "Zaidi, Syed Javaid",
+   "Saleem, Haleema"
+  ],
+  "journal": "Reverse Osmosis Systems",
+  "volume": "",
+  "page": "343-373",
+  "year": 2022,
+  "doi": "10.1016/b978-0-12-823965-0.00009-2",
+  "type": "book-chapter"
+ },
+ {
+  "query": "Uncertainty quantification machine learning materials science",
+  "similarity": 0.777,
+  "title": "Feature Importance and Uncertainty Quantification of Machine Learning Model in Materials Science",
+  "authors": [
+   "Liu, Zhichen",
+   "Singh, Akash",
+   "Li, Yumeng"
+  ],
+  "journal": "Volume 11: Mechanics of Solids, Structures and Fluids",
+  "volume": "",
+  "page": "",
+  "year": 2023,
+  "doi": "10.1115/imece2023-112990",
+  "type": "proceedings-article"
+ },
+ {
+  "query": "Interfacial polymerization thin film composite polyamide membrane structure property",
+  "similarity": 0.502,
+  "title": "Surface Engineering of Thin Film Composite Polyamide Membranes with Silver Nanoparticles through Layer-by-Layer Interfacial Polymerization for Antibacterial Properties",
+  "authors": [],
+  "journal": "",
+  "volume": "",
+  "page": "",
+  "year": null,
+  "doi": "10.1021/acsami.7b12314.s001",
+  "type": "component"
+ },
+ {
+  "query": "Salt permeability of polyamide membranes free volume positron annihilation",
+  "similarity": 0.508,
+  "title": "Correlation of Gas Permeability in a Metal-Organic Framework MIL-101(Cr)–Polysulfone Mixed-Matrix Membrane with Free Volume Measurements by Positron Annihilation Lifetime Spectroscopy (PALS)",
+  "authors": [
+   "Jeazet, Harold",
+   "Koschine, Tönjes",
+   "Staudt, Claudia",
+   "Raetzke, Klaus",
+   "Janiak, Christoph"
+  ],
+  "journal": "Membranes",
+  "volume": "3",
+  "page": "331-353",
+  "year": 2013,
+  "doi": "10.3390/membranes3040331",
+  "type": "journal-article"
+ },
+ {
+  "query": "Nanofiltration membranes review theory technology",
+  "similarity": 0.658,
+  "title": "Nanofiltration membranes",
+  "authors": [],
+  "journal": "Membrane Technology",
+  "volume": "1999",
+  "page": "13",
+  "year": 1999,
+  "doi": "10.1016/s0958-2118(00)80195-0",
+  "type": "journal-article"
+ },
+ {
+  "query": "Data-driven materials science: a review of challenges and opportunities",
+  "similarity": 0.746,
+  "title": "Data Driven Manufacturing: Challenges and Opportunities",
+  "authors": [
+   "Wicaksono, Hendro"
+  ],
+  "journal": "",
+  "volume": "",
+  "page": "",
+  "year": 2021,
+  "doi": "10.31219/osf.io/k2wmn",
+  "type": "posted-content"
+ }
+]

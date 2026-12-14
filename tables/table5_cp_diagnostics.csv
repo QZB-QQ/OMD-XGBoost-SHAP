@@ -1,0 +1,4 @@
+﻿diagnostic,result,consequence
+CP derived as $\exp(J_w/k_f)$ with a single assumed $k_f$,89% of records,"CP is a re-encoding of water flux, not an independent variable"
+$A$ reconstructed as $k_f\ln(CP)/(\Delta P-\Delta\pi)$,"$r$ = 0.92, median error 2.2%",a three-number identity replaces the measurement
+"implied $k_f = A\,\Delta P/\ln(CP)$",median 104 [101–121],confirms the assumed value was used to manufacture CP

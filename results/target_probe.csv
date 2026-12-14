@@ -1,0 +1,13 @@
+﻿target,scheme,model,r2,rmse
+Robs,grouped,rf,0.1264,11.513
+Robs,grouped,xgb,-0.0007,12.3224
+Robs,random,rf,0.5036,8.6788
+Robs,random,xgb,0.455,9.0939
+log10 A,grouped,rf,0.5359,0.2982
+log10 A,grouped,xgb,0.5649,0.2888
+log10 A,random,rf,0.8047,0.1934
+log10 A,random,xgb,0.833,0.1789
+log10 B,grouped,rf,0.1113,0.6744
+log10 B,grouped,xgb,0.1287,0.6678
+log10 B,random,rf,0.6314,0.4343
+log10 B,random,xgb,0.6389,0.4299

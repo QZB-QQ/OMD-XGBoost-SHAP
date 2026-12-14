@@ -1,0 +1,22 @@
+{
+  "Robs": {
+    "between_share": 0.6019239317852269,
+    "overall_sd": 12.3180903330221,
+    "mean_within_sd": 2.94674450370741
+  },
+  "log10A": {
+    "between_share": 0.6925701272738208,
+    "overall_sd": 0.43774493794761793,
+    "mean_within_sd": 0.16395599656271403
+  },
+  "log10B": {
+    "between_share": 0.6792111415910755,
+    "overall_sd": 0.7154469294241474,
+    "mean_within_sd": 0.2493195619882017
+  },
+  "log10Jw_proxy": {
+    "between_share": 0.7700234484375936,
+    "overall_sd": 0.5152656445976451,
+    "mean_within_sd": 0.16808857072759253
+  }
+}

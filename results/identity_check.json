@@ -1,0 +1,17 @@
+{
+  "A_from_identity": 0.8924555885950379,
+  "A_median_factor": 0.02443454864271921,
+  "A_from_identity_derived": 0.9194619326622635,
+  "A_median_factor_derived": 0.022291333832907434,
+  "r2_logA_by_identity only (1 number)": 0.7766235751174021,
+  "r2_logA_by_ln CP alone": -6.743760906404704,
+  "r2_logA_ols3_grouped": 0.44103760206191234,
+  "r2_logB_ols3_grouped": 0.0711850733756123,
+  "kf_implied_median": 104.44364286746753,
+  "kf_implied_iqr": [
+    101.24924884372975,
+    120.65329431102096
+  ],
+  "n_identity_basis": 1048,
+  "share_cp_derived": 0.8893023255813953
+}

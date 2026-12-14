@@ -1,0 +1,26 @@
+﻿property,records
+Records,1075
+References,187
+"Records per reference, median (max)",4 (48)
+Filtration mode: cross-flow,789 (73%)
+Filtration mode: dead-end,116 (11%)
+Filtration mode: not recorded,170 (16%)
+CP derived (k_f = 100),956 (89%)
+CP as reported,46 (4%)
+CP not recorded,73 (7%)
+CP missing after QC,27 (3%)
+__H__Pressure (bar),
+  0-10,161 (15%)
+  10-15,174 (16%)
+  15-20,470 (44%)
+  20-30,83 (8%)
+  30-50,24 (2%)
+  50-70,117 (11%)
+  >70,46 (4%)
+__H__NaCl (M),
+  0-0.02,149 (14%)
+  0.02-0.05,719 (67%)
+  0.05-0.10,24 (2%)
+  0.10-0.20,14 (1%)
+  0.20-0.40,3 (0%)
+  >0.40,166 (15%)

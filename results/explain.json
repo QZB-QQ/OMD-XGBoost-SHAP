@@ -1,0 +1,383 @@
+{
+  "n_records": 1075,
+  "n_studies": 187,
+  "Robs": {
+    "params": {
+      "colsample_bytree": 0.8,
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "min_child_weight": 1,
+      "n_estimators": 400,
+      "reg_lambda": 1.0,
+      "subsample": 0.8
+    },
+    "in_sample_r2": 0.921666145324707,
+    "shares": {
+      "operation": {
+        "share": 0.3208865523338318,
+        "ci_record": [
+          0.30283382534980774,
+          0.3388875424861908
+        ],
+        "ci_study": [
+          0.23227444291114807,
+          0.39468878507614136
+        ],
+        "seed_sd": 0.011456517174059943
+      },
+      "polarization": {
+        "share": 0.15618227422237396,
+        "ci_record": [
+          0.1453455686569214,
+          0.16748249530792236
+        ],
+        "ci_study": [
+          0.13023841381072998,
+          0.1876777708530426
+        ],
+        "seed_sd": 0.004603059407771557
+      },
+      "chemistry": {
+        "share": 0.33916017413139343,
+        "ci_record": [
+          0.31663453578948975,
+          0.36248424649238586
+        ],
+        "ci_study": [
+          0.23989921808242798,
+          0.47081491351127625
+        ],
+        "seed_sd": 0.004475986281520098
+      },
+      "structure": {
+        "share": 0.012106717564165592,
+        "ci_record": [
+          0.010694700293242931,
+          0.013702253811061382
+        ],
+        "ci_study": [
+          0.00953724980354309,
+          0.016004573553800583
+        ],
+        "seed_sd": 0.0016580479104358469
+      },
+      "modification": {
+        "share": 0.14709866046905518,
+        "ci_record": [
+          0.14022652804851532,
+          0.15454737842082977
+        ],
+        "ci_study": [
+          0.11636094003915787,
+          0.18054920434951782
+        ],
+        "seed_sd": 0.0041417561387443865
+      },
+      "recording": {
+        "share": 0.024565504863858223,
+        "ci_record": [
+          0.02290809527039528,
+          0.0264009740203619
+        ],
+        "ci_study": [
+          0.018272582441568375,
+          0.03237351402640343
+        ],
+        "seed_sd": 0.0014833398710744283
+      }
+    },
+    "top_features": {
+      "hydraulicP": 1.9264702796936035,
+      "chemistry__polyvinylalcohol": 1.7875570058822632,
+      "CP": 1.712892770767212,
+      "chemistry__polyamide": 1.416016697883606,
+      "NaCl_M": 1.2410414218902588,
+      "modification__synthesis_monomers": 0.5985977053642273,
+      "chemistry__other": 0.4297424554824829,
+      "modification__synthesis_deposition_method": 0.26891273260116577,
+      "filt_deadend": 0.22198618948459625,
+      "modification__synthesis_support": 0.17791634798049927,
+      "modification__synthesis_additives": 0.16316477954387665,
+      "filt_not_recorded": 0.13940030336380005,
+      "filt_crossflow": 0.12975040078163147,
+      "modification__other": 0.12195838987827301,
+      "modification__no_modification": 0.12101952731609344
+    }
+  },
+  "logA": {
+    "params": {
+      "colsample_bytree": 0.8,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "min_child_weight": 5,
+      "n_estimators": 400,
+      "reg_lambda": 1.0,
+      "subsample": 0.8
+    },
+    "in_sample_r2": 0.9514892101287842,
+    "shares": {
+      "operation": {
+        "share": 0.34478697180747986,
+        "ci_record": [
+          0.33314910531044006,
+          0.35617899894714355
+        ],
+        "ci_study": [
+          0.3121713697910309,
+          0.37291499972343445
+        ],
+        "seed_sd": 0.004358612484843257
+      },
+      "polarization": {
+        "share": 0.45807215571403503,
+        "ci_record": [
+          0.44488632678985596,
+          0.4709221422672272
+        ],
+        "ci_study": [
+          0.4289664626121521,
+          0.4895569682121277
+        ],
+        "seed_sd": 0.008762261501419096
+      },
+      "chemistry": {
+        "share": 0.06954476237297058,
+        "ci_record": [
+          0.06558836251497269,
+          0.0733407586812973
+        ],
+        "ci_study": [
+          0.05771823227405548,
+          0.0866900384426117
+        ],
+        "seed_sd": 0.0038021358237901415
+      },
+      "structure": {
+        "share": 0.016848329454660416,
+        "ci_record": [
+          0.01490768976509571,
+          0.01900072582066059
+        ],
+        "ci_study": [
+          0.013534003868699074,
+          0.02109573595225811
+        ],
+        "seed_sd": 0.0015352391322473015
+      },
+      "modification": {
+        "share": 0.051698967814445496,
+        "ci_record": [
+          0.04971521720290184,
+          0.05402093380689621
+        ],
+        "ci_study": [
+          0.04684136435389519,
+          0.05710607394576073
+        ],
+        "seed_sd": 0.0036850890399042213
+      },
+      "recording": {
+        "share": 0.05904875323176384,
+        "ci_record": [
+          0.05418052524328232,
+          0.06403911858797073
+        ],
+        "ci_study": [
+          0.046236440539360046,
+          0.07709915935993195
+        ],
+        "seed_sd": 0.003286464794914959
+      }
+    },
+    "top_features": {
+      "CP": 0.2434355467557907,
+      "hydraulicP": 0.13483628630638123,
+      "NaCl_M": 0.02881554514169693,
+      "chemistry__polyamide": 0.02088298089802265,
+      "cp_derived_kf100": 0.016304798424243927,
+      "filt_deadend": 0.012814527377486229,
+      "chemistry__other": 0.009237153455615044,
+      "cp_as_reported": 0.008420715108513832,
+      "modification__no_modification": 0.007160227280110121,
+      "filt_crossflow": 0.00676549831405282,
+      "modification__post_treatment_surface": 0.00643516331911087,
+      "chemistry__polyvinylalcohol": 0.0055785151198506355,
+      "modification__synthesis_support": 0.004205003846436739,
+      "cp_not_recorded": 0.0040882243774831295,
+      "modification__synthesis_additives": 0.003522926941514015
+    }
+  },
+  "permutation_drop_r2": {
+    "operation": 0.8107105612754821,
+    "polarization": 0.5701653152704239,
+    "chemistry": 0.7159535676240921,
+    "structure": 0.002795913815498352,
+    "modification": 0.12142379581928253,
+    "recording": 0.004693520069122314
+  },
+  "loro": [
+    {
+      "ref": "10.1002/app.1993.070500611",
+      "title": "10.1002/app.1993.070500611",
+      "n_removed": 48,
+      "share_operation": 0.4616089165210724,
+      "share_polarization": 0.1878216564655304,
+      "share_chemistry": 0.09413681924343109,
+      "share_structure": 0.019612643867731094,
+      "share_modification": 0.1946791112422943,
+      "share_recording": 0.042140815407037735
+    },
+    {
+      "ref": "U.S. Patent No. 4872984",
+      "title": "U.S. Patent No. 4872984",
+      "n_removed": 44,
+      "share_operation": 0.3177660405635834,
+      "share_polarization": 0.16475346684455872,
+      "share_chemistry": 0.343382865190506,
+      "share_structure": 0.019098224118351936,
+      "share_modification": 0.1379414051771164,
+      "share_recording": 0.017058033496141434
+    },
+    {
+      "ref": "U.S. Patent No. 4039440",
+      "title": "U.S. Patent No. 4039440",
+      "n_removed": 32,
+      "share_operation": 0.3092980980873108,
+      "share_polarization": 0.1409260779619217,
+      "share_chemistry": 0.37135592103004456,
+      "share_structure": 0.014482648111879826,
+      "share_modification": 0.1380678117275238,
+      "share_recording": 0.025869490578770638
+    },
+    {
+      "ref": "U.S. Patent No. 4983291",
+      "title": "U.S. Patent No. 4983291",
+      "n_removed": 28,
+      "share_operation": 0.322129487991333,
+      "share_polarization": 0.15284666419029236,
+      "share_chemistry": 0.33980831503868103,
+      "share_structure": 0.015803640708327293,
+      "share_modification": 0.13596192002296448,
+      "share_recording": 0.03344995900988579
+    },
+    {
+      "ref": "U.S. Patent No.4529646",
+      "title": "U.S. Patent No.4529646",
+      "n_removed": 24,
+      "share_operation": 0.3190551996231079,
+      "share_polarization": 0.15532584488391876,
+      "share_chemistry": 0.34608325362205505,
+      "share_structure": 0.012872658669948578,
+      "share_modification": 0.14281576871871948,
+      "share_recording": 0.02384732849895954
+    },
+    {
+      "ref": "10.1016/j.memsci.2020.118542",
+      "title": "10.1016/j.memsci.2020.118542",
+      "n_removed": 23,
+      "share_operation": 0.32124030590057373,
+      "share_polarization": 0.15611614286899567,
+      "share_chemistry": 0.34249329566955566,
+      "share_structure": 0.013297250494360924,
+      "share_modification": 0.14353206753730774,
+      "share_recording": 0.023320816457271576
+    },
+    {
+      "ref": "10.1016/j.memsci.2020.118681",
+      "title": "10.1016/j.memsci.2020.118681",
+      "n_removed": 20,
+      "share_operation": 0.32151761651039124,
+      "share_polarization": 0.15226620435714722,
+      "share_chemistry": 0.3511080741882324,
+      "share_structure": 0.012640274129807949,
+      "share_modification": 0.14085394144058228,
+      "share_recording": 0.021613914519548416
+    },
+    {
+      "ref": "10.1016/j.memsci.2013.12.066",
+      "title": "10.1016/j.memsci.2013.12.066",
+      "n_removed": 20,
+      "share_operation": 0.31272774934768677,
+      "share_polarization": 0.15447813272476196,
+      "share_chemistry": 0.34970003366470337,
+      "share_structure": 0.012078301049768925,
+      "share_modification": 0.14690904319286346,
+      "share_recording": 0.024106696248054504
+    },
+    {
+      "ref": "U.S. Patent No. 4761234",
+      "title": "U.S. Patent No. 4761234",
+      "n_removed": 19,
+      "share_operation": 0.32195553183555603,
+      "share_polarization": 0.16030889749526978,
+      "share_chemistry": 0.3279174268245697,
+      "share_structure": 0.013397236354649067,
+      "share_modification": 0.15174512565135956,
+      "share_recording": 0.024675767868757248
+    },
+    {
+      "ref": "10.1021/acs.estlett.0c00507",
+      "title": "10.1021/acs.estlett.0c00507",
+      "n_removed": 17,
+      "share_operation": 0.3130628168582916,
+      "share_polarization": 0.15528175234794617,
+      "share_chemistry": 0.3458424508571625,
+      "share_structure": 0.013879836536943913,
+      "share_modification": 0.14838290214538574,
+      "share_recording": 0.023550378158688545
+    }
+  ],
+  "ablations": {
+    "drop_CP": {
+      "operation": 0.3726377785205841,
+      "polarization": 0.0,
+      "chemistry": 0.3672494888305664,
+      "structure": 0.015099979005753994,
+      "modification": 0.2001936286687851,
+      "recording": 0.04481911659240723
+    },
+    "truncated_robs98": {
+      "n": 549,
+      "params": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 3,
+        "min_child_weight": 5,
+        "n_estimators": 400,
+        "reg_lambda": 1.0,
+        "subsample": 0.8
+      },
+      "shares": {
+        "operation": 0.32952725887298584,
+        "polarization": 0.14749650657176971,
+        "chemistry": 0.32984596490859985,
+        "structure": 0.036140844225883484,
+        "modification": 0.12868106365203857,
+        "recording": 0.028308313339948654
+      },
+      "top10": {
+        "chemistry__polyvinylalcohol": 3.002051591873169,
+        "hydraulicP": 2.6775052547454834,
+        "CP": 2.2668046951293945,
+        "NaCl_M": 2.243666172027588,
+        "chemistry__polyamide": 1.8730195760726929,
+        "modification__synthesis_monomers": 0.7829551696777344,
+        "structure__tfn_hybrid": 0.4789067804813385,
+        "modification__synthesis_deposition_method": 0.32772061228752136,
+        "modification__post_treatment_surface": 0.30427202582359314,
+        "cp_not_recorded": 0.24394148588180542
+      }
+    },
+    "operation_only": {
+      "n_features": 5,
+      "in_sample_r2": 0.6449153423309326
+    },
+    "chemistry_only": {
+      "n_features": 19,
+      "in_sample_r2": 0.45633548498153687
+    }
+  },
+  "cp_vs_A_pearson": 0.707633892977246,
+  "cp_vs_A_spearman": -0.034107459756277325,
+  "cp_derived_share": 0.8893023255813953
+}

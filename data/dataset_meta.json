@@ -1,0 +1,173 @@
+{
+  "n_records": 1075,
+  "n_references": 187,
+  "robs": {
+    "min": 12.6,
+    "p25": 94.6,
+    "median": 97.9,
+    "mean": 93.41070437209302,
+    "sd": 12.323823677681165,
+    "max": 99.91
+  },
+  "groups": {
+    "operation": [
+      "hydraulicP",
+      "NaCl_M",
+      "filt_crossflow",
+      "filt_deadend"
+    ],
+    "polarization": [
+      "CP"
+    ],
+    "chemistry": [
+      "chemistry__cellulose_ester",
+      "chemistry__graphene_oxide",
+      "chemistry__mof",
+      "chemistry__other",
+      "chemistry__polyamide",
+      "chemistry__polyvinylalcohol"
+    ],
+    "structure": [
+      "structure__asymmetric",
+      "structure__inorganic",
+      "structure__other",
+      "structure__polymeric_tfc",
+      "structure__tfn_hybrid"
+    ],
+    "modification": [
+      "modification__no_modification",
+      "modification__other",
+      "modification__post_treatment_surface",
+      "modification__synthesis_additives",
+      "modification__synthesis_deposition_method",
+      "modification__synthesis_monomers",
+      "modification__synthesis_solvent",
+      "modification__synthesis_support"
+    ],
+    "recording": [
+      "cp_as_reported",
+      "cp_derived_kf100",
+      "cp_not_recorded",
+      "cp_missing",
+      "filt_not_recorded"
+    ]
+  },
+  "features": [
+    "hydraulicP",
+    "NaCl_M",
+    "filt_crossflow",
+    "filt_deadend",
+    "CP",
+    "chemistry__cellulose_ester",
+    "chemistry__graphene_oxide",
+    "chemistry__mof",
+    "chemistry__other",
+    "chemistry__polyamide",
+    "chemistry__polyvinylalcohol",
+    "structure__asymmetric",
+    "structure__inorganic",
+    "structure__other",
+    "structure__polymeric_tfc",
+    "structure__tfn_hybrid",
+    "modification__no_modification",
+    "modification__other",
+    "modification__post_treatment_surface",
+    "modification__synthesis_additives",
+    "modification__synthesis_deposition_method",
+    "modification__synthesis_monomers",
+    "modification__synthesis_solvent",
+    "modification__synthesis_support",
+    "cp_as_reported",
+    "cp_derived_kf100",
+    "cp_not_recorded",
+    "cp_missing",
+    "filt_not_recorded"
+  ],
+  "flow": [
+    "[0] raw export: 1090 rows x 34 cols, 187 distinct references",
+    "[1] Robs reported as fraction (<1): 6 rows -> multiplied by 100 (values [0.869, 0.912, 0.954, 0.986, 0.986, 0.992])",
+    "    minimum Robs after unit repair: 12.60 %",
+    "[2] drop Robs outside (0, 100]: 0 rows",
+    "[3] drop non-positive / missing hydraulic pressure: 0 rows",
+    "[4] drop non-positive / missing NaCl concentration: 0 rows",
+    "[5] drop non-positive / missing A or B (physically invalid transport): 0 rows",
+    "[6] CP set to missing when <=0 or >6: 7 rows; CP missing total: 27 rows",
+    "[7] exact duplicate records removed: 15",
+    "[8] analysis set: 1075 records from 187 references",
+    "[9] structure: 5 indicators ['polymeric_tfc', 'tfn_hybrid', 'asymmetric', 'inorganic', 'other']",
+    "[9] chemistry: 6 indicators ['cellulose_ester', 'graphene_oxide', 'mof', 'other', 'polyamide', 'polyvinylalcohol']",
+    "[9] modification: 8 indicators ['no_modification', 'other', 'post_treatment_surface', 'synthesis_additives', 'synthesis_deposition_method', 'synthesis_monomers', 'synthesis_solvent', 'synthesis_support']",
+    "[10] excluded as target-leakage / post-hoc / >=65% missing: ['A', 'B', 'Rreal', 'osmoticP', 'Pw', 'Ps', 'pwPs', 'AB', 'thickness', 'roughness', 'CA', 'pH', 'name', 'reportTitle', 'reportAuthor', 'year', 'filtrationMode', 'cpMode']",
+    "[11] note: A, B enter the target by construction (Robs = f(A, B, dP, CP)); Rreal is the OMD model output = target.  None may be used as a feature."
+  ],
+  "folded_into_other": {
+    "structure": {},
+    "chemistry": {
+      "Other": 168,
+      "Polyfurfurylalcohol": 13,
+      "Cellulose triacetate": 3,
+      "Zeolite": 4,
+      "Polysulfone": 9,
+      "Polyamine": 11,
+      "Polyethersulfone": 6,
+      "Polyethyleneimine": 7,
+      "Polyester": 9,
+      "Polymers of intrinsic microporosity": 1,
+      "Polydopamine": 3,
+      "Carbon nanotube": 3,
+      "Polyethylene": 1,
+      "Polyacrylonitrile": 2,
+      "Polyimide": 1,
+      "Perfluorosulfonic acid-based polymer": 1
+    },
+    "modification": {
+      "Other": 117,
+      "Post-treatment: solvent annealing": 12,
+      "Post-treatment: solvent activation": 5
+    }
+  },
+  "level_counts": {
+    "structure": {
+      "Polymeric TFC": 853,
+      "Other": 12,
+      "TFN / Hybrid": 186,
+      "Asymmetric": 17,
+      "Inorganic": 7
+    },
+    "chemistry": {
+      "Polyamide": 909,
+      "Other": 168,
+      "Polyfurfurylalcohol": 13,
+      "Cellulose triacetate": 3,
+      "Zeolite": 4,
+      "Polysulfone": 9,
+      "Polyamine": 11,
+      "Graphene oxide": 22,
+      "Cellulose acetate": 15,
+      "Polyvinylalcohol": 48,
+      "Polyethersulfone": 6,
+      "Polyethyleneimine": 7,
+      "Polyester": 9,
+      "Polymers of intrinsic microporosity": 1,
+      "Metal-organic framework": 30,
+      "Polydopamine": 3,
+      "Carbon nanotube": 3,
+      "Polyethylene": 1,
+      "Polyacrylonitrile": 2,
+      "Polyimide": 1,
+      "Perfluorosulfonic acid-based polymer": 1
+    },
+    "modification": {
+      "Other": 117,
+      "Synthesis: monomers": 168,
+      "Post-treatment: surface": 186,
+      "No modification": 149,
+      "Synthesis: solvent": 156,
+      "Synthesis: support": 108,
+      "Post-treatment: solvent annealing": 12,
+      "Synthesis: deposition method": 37,
+      "Synthesis: additives": 265,
+      "Post-treatment: solvent activation": 5
+    }
+  }
+}
