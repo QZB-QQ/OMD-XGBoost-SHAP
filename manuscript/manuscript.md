@@ -234,7 +234,7 @@ The author declares no competing financial interests or personal relationships t
 
 ## Data availability
 
-The re-built corpus, the scripts that reproduce every number and figure in this paper, and the raw SHAP matrices are available at https://github.com/QZB-QQ/OMD-XGBoost-SHAP and archived at https://doi.org/10.5281/zenodo.23618723.
+The re-built corpus, the scripts that reproduce every number and figure in this paper, and the raw SHAP matrices are available at https://github.com/QZB-QQ/OMD-XGBoost-SHAP and archived at https://doi.org/10.5281/zenodo.23618722 (version 2.0.0, concept DOI, always resolves to the latest release).
 
 ## Acknowledgements
 
