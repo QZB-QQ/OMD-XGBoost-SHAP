@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "title": "How much of RO/NF rejection is chemistry and how much is operation? A study-grouped re-analysis of 1,075 Open Membrane Database records",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "<p>Code, data and figures for a study-grouped re-analysis of the Open Membrane Database (OMD). The corpus is rebuilt from the raw export without truncating the target variable (1,075 records from 187 references).</p><p>Three results. (1) Between-study variance dominates: 60% of the total sum of squares of salt rejection, 69% of water permeability and 68% of salt permeability lies between studies, so random cross-validation returns R2 = 0.46 for rejection while grouping the folds by reference returns 0.02. (2) For 89% of records the concentration-polarisation factor is not measured but computed as exp(Jw/kf) with kf = 100 L m-2 h-1 bar-1; inverting the identity recovers the reported water permeability with r = 0.92 and a median error of 2.2%, so CP re-encodes the flux it is meant to explain. With CP removed, no target is predictable across studies (R2 below zero). (3) The chemistry-versus-operation attribution split is not identifiable: operation and chemistry take 32% and 34% of the mean absolute SHAP value, the study-bootstrap 95% intervals span 16 to 23 percentage points, and deleting one 48-record study moves the chemistry share from 34% to 9%.</p><p>Contents: data/omd_v2.csv (1,075 x 41) with the build log; src/ (01-10, the full pipeline, seeded); results/ (every number quoted in the paper, including the SHAP matrices); figures/ (fig1-fig6, 300 dpi); tables/; manuscript/ (Markdown sources, English and Chinese Word manuscripts, Supporting Information and cover letter).</p><p>Version 2.0.x supersedes 1.0.0, whose reported cross-validated R2 could not be reproduced from the data file it shipped. Version 2.0.1 adds the Chinese manuscript, the cover letter and a corrected Fig. 2 legend; no number changed.</p>",
+    "creators": [
+      {
+        "name": "Qin, Zibo",
+        "affiliation": "School of Chemistry and Chemical Engineering, Xi'an Shiyou University, Xi'an 710065, China"
+      }
+    ],
+    "keywords": [
+      "reverse osmosis",
+      "nanofiltration",
+      "explainable machine learning",
+      "SHAP",
+      "Open Membrane Database",
+      "cross-validation",
+      "reproducibility",
+      "concentration polarisation"
+    ],
+    "license": "MIT",
+    "access_right": "open",
+    "language": "eng",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/QZB-QQ/OMD-XGBoost-SHAP",
+        "relation": "isSupplementTo",
+        "resource_type": "software"
+      },
+      {
+        "identifier": "10.1016/j.memsci.2021.119927",
+        "relation": "isDerivedFrom",
+        "resource_type": "publication"
+      }
+    ],
+    "notes": "Raw export used: OMD_RO_2026-10-21.csv (get from https://www.openmembranedatabase.org). All randomness seeded with 42, 7, 2024."
+  }
+}
